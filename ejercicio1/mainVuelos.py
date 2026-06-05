@@ -1,3 +1,4 @@
+
 """
 Sistema de Gestion de Vuelos
 Se desea construir un sistema para gestionar los vuelos de una aerolinea. 
@@ -17,23 +18,23 @@ Consideraciones:
 •Un vuelo esta lleno si tiene 200 o mas pasajeros.
 
 Consignas
-HECHO 1.Escribir la funcion cargar_vuelos(nombre_archivo) que lea el archivo
+ 1.Escribir la funcion cargar_vuelos(nombre_archivo) que lea el archivo
 y retorne una matriz donde cada fila representa un vuelo.
 La funcion debe manejar excepciones e ignorar las lineas vacias o mal formadas. Retornar la matriz completa.
 
-HECHO 2.Escribir la funcion mostrar_tabla(matriz) que imprima los vuelos en formato tabla.
+ 2.Escribir la funcion mostrar_tabla(matriz) que imprima los vuelos en formato tabla.
 Los textos deben mostrarse en mayusculas.
 
-HECHO 3.Escribir la funcion buscar_vuelo(matriz, codigo) que reciba la matriz y un codigo de vuelo
+ 3.Escribir la funcion buscar_vuelo(matriz, codigo) que reciba la matriz y un codigo de vuelo
 (sin importar mayusculas/minusculas) y retorne la fila del vuelo si existe, o None si no se encontro.
 
-HECHO 4.Escribir la funcion calcular_recaudacion(pasajeros, precio_ticket)
+ 4.Escribir la funcion calcular_recaudacion(pasajeros, precio_ticket)
 que calcule y retorne la recaudacion total del vuelo.
 
-HECHO 5.Escribir la funcion agregar_vuelo(matriz, codigo, destino, aerolinea, pasajeros, precio_ticket)
+ 5.Escribir la funcion agregar_vuelo(matriz, codigo, destino, aerolinea, pasajeros, precio_ticket)
 que incorpore un nuevo vuelo a la matriz y retorne la matriz actualizada.
 
-HECHO 6.Escribir la funcion estadistica(matriz) que recorra la matriz y retorne un diccionario con la siguiente estructura:
+ 6.Escribir la funcion estadistica(matriz) que recorra la matriz y retorne un diccionario con la siguiente estructura:
 {
 "cantidad_total": int,
 "vuelos_llenos": int,
@@ -240,7 +241,7 @@ def main():
     print("Sistema de Vuelos de Aerolineas")
     
     print("#"*60)
-    matrizVuelos=cargarVuelo("vuelos.txt")
+    matrizVuelos=cargarVuelo("vuelos2.txt")
     
     print()
     mostrarMatriz(matrizVuelos)
